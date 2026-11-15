@@ -1,11 +1,41 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="utf-8" />
+    <meta charset="utf8" />
     <meta
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
+    <style>
+      :root {
+        color-scheme: light;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        font:
+          14px -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background: #fff;
+        color: #000;
+      }
+      img {
+        max-width: 100%;
+      }
+      [hidden]:not([hidden="until-found" i]) {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <meta name="claude:viewport-fit-sides" content="cover" />
     <title>Adam's Phrase Cards</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1008,9 +1038,7 @@
         }
       }
     </style>
-    <script src="https://accounts.google.com/gsi/client" async defer></script>
-  </head>
-  <body>
+
     <div class="wrap">
       <header>
         <div class="head-top">
@@ -1549,6 +1577,226 @@
           ],
           dict: "definitely",
         },
+        {
+          lesson: "Lesson 3",
+          en: "athletic",
+          uk: "спортивний, фізично сильний",
+          es: "atlético/a, deportista",
+          ex: "My brother is very ___. He runs and swims every day.",
+          ans: "athletic",
+          col: ["an athletic person", "an athletic build", "tall and athletic"],
+          dict: "athletic",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "creative",
+          uk: "творчий, винахідливий",
+          es: "creativo/a",
+          ex: "She is very ___. She paints pictures and writes stories.",
+          ans: "creative",
+          col: ["a creative person", "creative ideas", "a creative job"],
+          dict: "creative",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "kind",
+          uk: "добрий, привітний",
+          es: "amable, bondadoso/a",
+          ex: "Our neighbour is very ___. She always helps old people.",
+          ans: "kind",
+          col: ["a kind person", "be kind to animals", "kind and friendly"],
+          dict: "kind",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "smart",
+          uk: "кмітливий, розумний",
+          es: "listo/a, espabilado/a",
+          ex: "Tom is a very ___ boy. He always gets good grades.",
+          ans: "smart",
+          col: ["a smart student", "a smart idea", "smart and funny"],
+          dict: "smart",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "hard-working",
+          uk: "працьовитий, старанний",
+          es: "trabajador/a, muy aplicado/a",
+          ex: "My mother is very ___. She works from morning till night.",
+          ans: "hard-working",
+          col: [
+            "a hard-working student",
+            "hard-working and honest",
+            "a hard-working team",
+          ],
+          dict: "hard-working",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "social",
+          uk: "товариський, комунікабельний",
+          es: "sociable, extrovertido/a",
+          ex: "Ben is a very ___ person. He loves parties and meeting new people.",
+          ans: "social",
+          col: ["a social person", "a social life", "social media"],
+          dict: "social",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "popular",
+          uk: "популярний, улюблений багатьма",
+          es: "popular, querido/a por todos",
+          ex: "Mia is very ___ at school. Everyone wants to be her friend.",
+          ans: "popular",
+          col: ["a popular girl", "popular with children", "very popular"],
+          dict: "popular",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "intelligent",
+          uk: "інтелектуальний, дуже розумний",
+          es: "inteligente",
+          ex: "My cousin is very ___. He speaks four languages.",
+          ans: "intelligent",
+          col: [
+            "an intelligent person",
+            "an intelligent question",
+            "intelligent and kind",
+          ],
+          dict: "intelligent",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "naughty",
+          uk: "неслухняний (про дітей)",
+          es: "travieso/a, malo/a (se dice de niños)",
+          ex: "My little brother was ___ today. He drew on the wall with a pen.",
+          ans: "naughty",
+          col: ["a naughty child", "a naughty boy", "be naughty"],
+          dict: "naughty",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "quiet",
+          uk: "тихий, мовчазний",
+          es: "callado/a, tranquilo/a",
+          ex: "Anna is a ___ girl. She doesn't talk much.",
+          ans: "quiet",
+          col: ["a quiet child", "keep quiet", "a quiet street"],
+          dict: "quiet",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "play chess",
+          uk: "грати в шахи",
+          es: "jugar al ajedrez",
+          ex: "My grandfather and I ___ every Sunday.",
+          ans: "play chess",
+          col: ["play chess online", "a chess club", "a chess player"],
+          dict: "chess",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "step-brother",
+          uk: "зведений брат (син вітчима чи мачухи)",
+          es: "hermanastro",
+          ex: "My dad's new wife has a son. He is my ___.",
+          ans: "step-brother",
+          col: [
+            "my step-brother",
+            "a younger step-brother",
+            "live with my step-brother",
+          ],
+          dict: "stepbrother",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "step-mother",
+          uk: "мачуха (нова дружина батька)",
+          es: "madrastra",
+          ex: "My dad got married again, and now I have a ___.",
+          ans: "step-mother",
+          col: [
+            "a kind step-mother",
+            "my step-mother",
+            "live with my step-mother",
+          ],
+          dict: "stepmother",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "judge",
+          uk: "суддя",
+          es: "juez/jueza",
+          ex: "The ___ listened to everyone and then made a decision.",
+          ans: "judge",
+          col: ["a fair judge", "a famous judge", "the judge's decision"],
+          dict: "judge",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "lawyer",
+          uk: "адвокат, юрист",
+          es: "abogado/a",
+          ex: "My aunt is a ___. She helps people in court.",
+          ans: "lawyer",
+          col: ["see a lawyer", "a good lawyer", "a young lawyer"],
+          dict: "lawyer",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "slim",
+          uk: "стрункий, тонкий (приємно про фігуру)",
+          es: "delgado/a, esbelto/a",
+          ex: "She is tall and ___, with long dark hair.",
+          ans: "slim",
+          col: ["slim and tall", "a slim figure", "stay slim"],
+          dict: "slim",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "stage",
+          uk: "сцена; етап (періоду, процесу)",
+          es: "escenario; etapa",
+          ex: "The singer walked onto the ___ and everyone clapped.",
+          ans: "stage",
+          col: ["on stage", "go on stage", "a big stage"],
+          dict: "stage",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "appearance",
+          uk: "зовнішність, вигляд",
+          es: "aspecto físico, apariencia",
+          ex: "In the test, you describe a person's ___: hair, eyes and height.",
+          ans: "appearance",
+          col: [
+            "describe a person's appearance",
+            "physical appearance",
+            "change your appearance",
+          ],
+          dict: "appearance",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "male",
+          uk: "чоловічої статі, чоловічий",
+          es: "masculino, de sexo masculino (varón)",
+          ex: "On the form, you choose 'female' or '___'.",
+          ans: "male",
+          col: ["a male nurse", "a male teacher", "male and female"],
+          dict: "male",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "female",
+          uk: "жіночої статі, жіночий",
+          es: "femenino, de sexo femenino (mujer)",
+          ex: "A ___ lion has no mane, but a male lion does.",
+          ans: "female",
+          col: ["a female doctor", "a female singer", "female students"],
+          dict: "female",
+        },
       ];
 
       const FORKS = [
@@ -1624,6 +1872,33 @@
           why_es:
             "On the spur of the moment, on the phone, on time, on holiday. Pero «con antelación» es in advance, con la preposición in, no on.",
         },
+        {
+          lesson: "Lesson 3",
+          word: "play",
+          ok: ["chess", "football", "the guitar", "cards"],
+          bad: ["a book"],
+          why: "Play ми кажемо про ігри, спорт і музичні інструменти: play chess, play football, play cards, play the guitar. Книгу ми не «граємо», а read.",
+          why_es:
+            "Play se usa con juegos, deportes e instrumentos: play chess, play football, play cards, play the guitar. Un libro no se «juega»: se lee (read).",
+        },
+        {
+          lesson: "Lesson 3",
+          word: "look",
+          ok: ["slim", "kind", "smart", "tired"],
+          bad: ["a judge"],
+          why: "Після look стоїть прикметник: look slim, look kind, look smart, look tired. Якщо далі йде іменник, потрібне look like: look like a judge.",
+          why_es:
+            "Después de look va un adjetivo: look slim, look kind, look smart, look tired. Si sigue un sustantivo, hace falta look like: look like a judge.",
+        },
+        {
+          lesson: "Lesson 3",
+          word: "keep",
+          ok: ["quiet", "fit", "calm", "a secret"],
+          bad: ["naughty"],
+          why: "Keep можна сказати так: keep quiet, keep fit, keep calm, keep a secret. «Keep naughty» не кажуть: ми кажемо be naughty.",
+          why_es:
+            "Con keep decimos: keep quiet, keep fit, keep calm, keep a secret. «Keep naughty» no se dice: decimos be naughty.",
+        },
       ];
 
       const SORTS = [
@@ -1689,6 +1964,44 @@
               "I'd love to!",
               "Definitely, yes!",
             ],
+          },
+        },
+        {
+          lesson: "Lesson 3",
+          title: "People: character, looks and roles",
+          title_es: "Personas: carácter, aspecto y roles",
+          cats_es: [
+            "Carácter",
+            "Aspecto y sexo",
+            "Familia y profesiones",
+            "Tiempo libre",
+          ],
+          cats: {
+            Character: [
+              "creative",
+              "kind",
+              "smart",
+              "hard-working",
+              "social",
+              "popular",
+              "intelligent",
+              "naughty",
+              "quiet",
+            ],
+            "Appearance and gender": [
+              "athletic",
+              "slim",
+              "appearance",
+              "male",
+              "female",
+            ],
+            "Family and jobs": [
+              "step-brother",
+              "step-mother",
+              "judge",
+              "lawyer",
+            ],
+            "Free time": ["play chess", "stage"],
           },
         },
       ];
