@@ -1028,6 +1028,37 @@
         margin: 0;
         min-height: 1.2em;
       }
+      .fx-sent {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        font-size: 18px;
+      }
+      .fx-part {
+        border: 1.5px dashed var(--line);
+        background: var(--surface);
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-weight: 600;
+        text-align: left;
+      }
+      .fx-part.miss {
+        border-style: solid;
+        opacity: 0.55;
+        animation: shake 0.35s;
+      }
+      .fx-part.found {
+        border-style: solid;
+        border-color: var(--bad);
+        background: var(--bad-soft);
+        color: var(--bad);
+        text-decoration: line-through;
+      }
+      .fx-step {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
       @media (prefers-reduced-motion: reduce) {
         .card,
         .bar i {
@@ -1797,6 +1828,381 @@
           col: ["a female doctor", "a female singer", "female students"],
           dict: "female",
         },
+        {
+          lesson: "Lesson 4",
+          en: "borrow",
+          uk: "позичати (брати в когось на час)",
+          es: "pedir prestado, tomar prestado",
+          ex: "Can I ___ your pen, please? I left mine at home.",
+          ans: "borrow",
+          col: [
+            "borrow a book",
+            "borrow money",
+            "borrow something from a friend",
+          ],
+          dict: "borrow",
+          kind: "study",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "noon",
+          uk: "полудень, дванадцята година дня",
+          es: "mediodía (las doce)",
+          ex: "We have lunch at ___, at twelve o'clock.",
+          ans: "noon",
+          col: ["at noon", "before noon", "twelve noon"],
+          dict: "noon",
+          kind: "time",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "midnight",
+          uk: "північ, дванадцята година ночі",
+          es: "medianoche",
+          ex: "On New Year's Eve we stay awake until ___.",
+          ans: "midnight",
+          col: ["at midnight", "after midnight", "until midnight"],
+          dict: "midnight",
+          kind: "time",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "schedule",
+          uk: "розклад, графік",
+          es: "horario, programa",
+          ex: "Maths is on Monday in our school ___.",
+          ans: "schedule",
+          col: ["a busy schedule", "a school schedule", "on schedule"],
+          dict: "schedule",
+          kind: "time",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "make crafts",
+          uk: "робити вироби своїми руками",
+          es: "hacer manualidades",
+          ex: "We ___ from paper and glue in art class.",
+          ans: "make crafts",
+          col: [
+            "make paper crafts",
+            "make Christmas crafts",
+            "make crafts at home",
+          ],
+          dict: "craft",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "tryout",
+          uk: "відбіркове випробування (щоб потрапити в команду)",
+          es: "prueba de selección (para un equipo)",
+          ex: "I want to join the football team, so I'm going to the ___ on Friday.",
+          ans: "tryout",
+          col: ["a football tryout", "go to tryouts", "team tryouts"],
+          dict: "tryout",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "adult",
+          uk: "дорослий",
+          es: "adulto/a",
+          ex: "Children under ten must come with an ___.",
+          ans: "adult",
+          col: ["a young adult", "an adult ticket", "adults and children"],
+          dict: "adult",
+          kind: "people",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "solve",
+          uk: "розв'язувати (задачу), вирішувати (проблему)",
+          es: "resolver",
+          ex: "Can you help me ___ this maths problem?",
+          ans: "solve",
+          col: ["solve a problem", "solve a puzzle", "solve a mystery"],
+          dict: "solve",
+          kind: "study",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "novel",
+          uk: "роман",
+          es: "novela",
+          ex: "I'm reading a long ___ about a girl who lives on an island.",
+          ans: "novel",
+          col: ["read a novel", "write a novel", "a detective novel"],
+          dict: "novel",
+          kind: "study",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "adventurous",
+          uk: "той, хто любить пригоди; сміливий",
+          es: "aventurero/a",
+          ex: "My aunt is very ___. She loves trying new things and visiting new places.",
+          ans: "adventurous",
+          col: [
+            "an adventurous person",
+            "feel adventurous",
+            "an adventurous trip",
+          ],
+          dict: "adventurous",
+          kind: "people",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "strategy games",
+          uk: "стратегічні ігри",
+          es: "juegos de estrategia",
+          ex: "Chess is one of the most famous ___ in the world.",
+          ans: "strategy games",
+          col: [
+            "play strategy games",
+            "online strategy games",
+            "be good at strategy games",
+          ],
+          dict: "strategy",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "willow",
+          uk: "верба",
+          es: "sauce",
+          ex: "We sat under a big ___ next to the river. Its long branches touched the water.",
+          ans: "willow",
+          col: ["a weeping willow", "a willow tree", "under a willow"],
+          dict: "willow",
+          kind: "people",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "flip in the air",
+          uk: "перевертатися в повітрі (робити сальто)",
+          es: "dar una voltereta en el aire",
+          ex: "The dolphin can jump out of the water and ___.",
+          ans: "flip in the air",
+          col: ["do a flip", "a back flip", "flip a coin in the air"],
+          dict: "flip",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "do experiments",
+          uk: "проводити досліди, експерименти",
+          es: "hacer experimentos",
+          ex: "In science lessons we ___ with water and salt.",
+          ans: "do experiments",
+          col: [
+            "do science experiments",
+            "do an experiment",
+            "do experiments in a lab",
+          ],
+          dict: "experiment",
+          kind: "study",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "record videos",
+          uk: "записувати, знімати відео",
+          es: "grabar vídeos",
+          ex: "I use my phone to ___ of my dog doing tricks.",
+          ans: "record videos",
+          col: [
+            "record a video",
+            "record videos on your phone",
+            "record videos for friends",
+          ],
+          dict: "record",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "look after",
+          uk: "доглядати за, піклуватися про",
+          es: "cuidar de",
+          ex: "Can you ___ my little brother while I go to the shop?",
+          ans: "look after",
+          col: ["look after a baby", "look after a pet", "look after yourself"],
+          dict: "look after",
+          kind: "people",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "design buildings",
+          uk: "проєктувати будівлі",
+          es: "diseñar edificios",
+          ex: "Architects ___, such as houses, schools and museums.",
+          ans: "design buildings",
+          col: [
+            "design modern buildings",
+            "design a house",
+            "design a new school",
+          ],
+          dict: "design",
+          kind: "jobs",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "deliver water",
+          uk: "доставляти воду",
+          es: "repartir agua, llevar agua",
+          ex: "Big trucks ___ to villages when there is no rain.",
+          ans: "deliver water",
+          col: [
+            "deliver water to homes",
+            "deliver water by truck",
+            "deliver food and water",
+          ],
+          dict: "deliver",
+          kind: "jobs",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "practise sports",
+          uk: "займатися спортом (тренуватися)",
+          es: "practicar deportes",
+          ex: "I ___ three times a week: football and swimming.",
+          ans: "practise sports",
+          col: [
+            "practise sports after school",
+            "practise team sports",
+            "practise sports every day",
+          ],
+          dict: "practise",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "primary school teacher",
+          uk: "учитель / учителька початкової школи",
+          es: "maestro/a de primaria",
+          ex: "My mum is a ___. Her pupils are six years old.",
+          ans: "primary school teacher",
+          col: [
+            "a good primary school teacher",
+            "work as a primary school teacher",
+            "become a primary school teacher",
+          ],
+          dict: "primary school",
+          kind: "jobs",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "ambulance driver",
+          uk: "водій швидкої допомоги",
+          es: "conductor/a de ambulancia",
+          ex: "The ___ took the sick man to hospital very fast.",
+          ans: "ambulance driver",
+          col: [
+            "work as an ambulance driver",
+            "an experienced ambulance driver",
+            "call an ambulance",
+          ],
+          dict: "ambulance",
+          kind: "jobs",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "expect",
+          uk: "очікувати, сподіватися (що щось станеться)",
+          es: "esperar (contar con que algo pase)",
+          ex: "The sky is very dark. I ___ it will rain soon.",
+          ans: "expect",
+          col: ["expect a call", "expect a baby", "expect to win"],
+          dict: "expect",
+          kind: "time",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "warm up",
+          uk: "розминатися, робити розминку",
+          es: "calentar (antes de hacer ejercicio)",
+          ex: "Always ___ before you run, so you don't hurt your legs.",
+          ans: "warm up",
+          col: [
+            "warm up before a game",
+            "warm up your muscles",
+            "warm up for ten minutes",
+          ],
+          dict: "warm up",
+          kind: "hobby",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "delivery",
+          uk: "доставка",
+          es: "entrega, reparto",
+          ex: "The pizza shop has free ___, so we don't need to go there.",
+          ans: "delivery",
+          col: ["free delivery", "a delivery driver", "home delivery"],
+          dict: "delivery",
+          kind: "jobs",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "kennel",
+          uk: "собача будка",
+          es: "caseta del perro",
+          ex: "Our dog sleeps in a wooden ___ in the garden.",
+          ans: "kennel",
+          col: ["a dog kennel", "a wooden kennel", "sleep in a kennel"],
+          dict: "kennel",
+          kind: "people",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "hand in",
+          uk: "здавати (роботу, домашнє завдання)",
+          es: "entregar (un trabajo, los deberes)",
+          ex: "Please ___ your homework on Friday.",
+          ans: "hand in",
+          col: ["hand in your homework", "hand in an essay", "hand in a test"],
+          dict: "hand in",
+          kind: "study",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "tired",
+          uk: "втомлений",
+          es: "cansado/a",
+          ex: "I'm very ___ today because I went to bed late.",
+          ans: "tired",
+          col: ["feel tired", "look tired", "tired after school"],
+          dict: "tired",
+          kind: "people",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "work long hours",
+          uk: "працювати довгі години (дуже довго щодня)",
+          es: "trabajar muchas horas",
+          ex: "Doctors often ___, sometimes from morning until night.",
+          ans: "work long hours",
+          col: [
+            "have to work long hours",
+            "work very long hours",
+            "work long hours every day",
+          ],
+          dict: "work",
+          kind: "jobs",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "warehouse",
+          uk: "склад (будівля для товарів)",
+          es: "almacén (nave)",
+          ex: "The boxes are kept in a big ___ before they go to the shops.",
+          ans: "warehouse",
+          col: [
+            "work in a warehouse",
+            "a large warehouse",
+            "a warehouse worker",
+          ],
+          dict: "warehouse",
+          kind: "jobs",
+        },
       ];
 
       const FORKS = [
@@ -1898,6 +2304,42 @@
           why: "Keep можна сказати так: keep quiet, keep fit, keep calm, keep a secret. «Keep naughty» не кажуть: ми кажемо be naughty.",
           why_es:
             "Con keep decimos: keep quiet, keep fit, keep calm, keep a secret. «Keep naughty» no se dice: decimos be naughty.",
+        },
+        {
+          lesson: "Lesson 4",
+          word: "do",
+          ok: ["experiments", "homework", "sport", "the shopping"],
+          bad: ["a mistake"],
+          why: "Do experiments, do homework, do sport, do the shopping. А помилку «роблять» з make: make a mistake.",
+          why_es:
+            "Do experiments, do homework, do sport, do the shopping. Pero con «mistake» se usa make: make a mistake.",
+        },
+        {
+          lesson: "Lesson 4",
+          word: "make",
+          ok: ["crafts", "a video", "a mistake", "friends"],
+          bad: ["experiments"],
+          why: "Make crafts, make a video, make a mistake, make friends. Досліди проводять з do: do experiments.",
+          why_es:
+            "Make crafts, make a video, make a mistake, make friends. Con experimentos se usa do: do experiments.",
+        },
+        {
+          lesson: "Lesson 4",
+          word: "solve",
+          ok: ["a problem", "a puzzle", "a mystery", "a crime"],
+          bad: ["a novel"],
+          why: "Solve — знайти відповідь: solve a problem, a puzzle, a mystery, a crime. Роман ми не «розв’язуємо», а read або write.",
+          why_es:
+            "Solve = encontrar la solución: a problem, a puzzle, a mystery, a crime. Una novela se lee (read) o se escribe (write).",
+        },
+        {
+          lesson: "Lesson 4",
+          word: "hand in",
+          ok: ["your homework", "an essay", "a form", "a test"],
+          bad: ["a tryout"],
+          why: "Hand in — здати роботу чи документ: your homework, an essay, a form, a test. Відбір не «здають»: на нього go to.",
+          why_es:
+            "Hand in = entregar un trabajo o documento: homework, an essay, a form, a test. A una prueba de selección se va (go to a tryout).",
         },
       ];
 
@@ -2005,6 +2447,1471 @@
           },
         },
       ];
+      const FIXES = [
+        {
+          lesson: "Lesson 1",
+          en: "costume",
+          parts: ["I am wearing", "a pirate custom", "to the party."],
+          bad: 1,
+          fix: ["a pirate costume"],
+          why: "Костюм — costume. Custom означає «звичай».",
+          why_es: "Disfraz es costume. Custom significa «costumbre».",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "pumpkin",
+          parts: ["We bought", "a pumpkim", "at the market."],
+          bad: 1,
+          fix: ["a pumpkin"],
+          why: "Пишемо pumpkin, з n на кінці.",
+          why_es: "Se escribe pumpkin, con n al final.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "witch",
+          parts: ["The which", "has a black hat and a broom."],
+          bad: 0,
+          fix: ["the witch"],
+          why: "Відьма — witch. Which означає «котрий».",
+          why_es: "Bruja es witch. Which significa «cuál».",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "haunted house",
+          parts: ["Nobody wants to sleep", "in the haunt house."],
+          bad: 1,
+          fix: ["in the haunted house"],
+          why: "Кажемо haunted house, із закінченням -ed.",
+          why_es: "Se dice haunted house, con -ed.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "ghost",
+          parts: ["My little brother", "is afraid from ghosts."],
+          bad: 1,
+          fix: ["is afraid of ghosts"],
+          why: "Боятися чогось — afraid of.",
+          why_es: "Tener miedo de algo es afraid of.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "skeleton",
+          parts: ["The museum has", "a old skeleton."],
+          bad: 1,
+          fix: ["an old skeleton"],
+          why: "Перед голосним звуком — an.",
+          why_es: "Antes de sonido vocálico va an.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "dress up",
+          parts: ["Every Halloween, Kate", "dress up", "as a cat."],
+          bad: 1,
+          fix: ["dresses up"],
+          why: "Kate — це she, тому дієслово з -es.",
+          why_es: "Con Kate (she) el verbo lleva -es.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "feel scared",
+          parts: ["Sometimes I", "feel scare", "at night."],
+          bad: 1,
+          fix: ["feel scared"],
+          why: "Після feel потрібен прикметник scared.",
+          why_es: "Después de feel va el adjetivo scared.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "spider web",
+          parts: ["Look! There is a fly", "on the web spider."],
+          bad: 1,
+          fix: ["on the spider web", "on the spiderweb"],
+          why: "Спочатку spider, потім web.",
+          why_es: "Primero spider y después web.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "break a mirror",
+          parts: ["Be careful!", "Don't broke", "the mirror."],
+          bad: 1,
+          fix: ["don't break", "dont break", "do not break"],
+          why: "Після don't — перша форма дієслова: break.",
+          why_es: "Después de don't va la forma base: break.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "sweep at night",
+          parts: ["My grandma says,", '"Never sweep', 'in night."'],
+          bad: 2,
+          fix: ["at night"],
+          why: "Уночі — at night.",
+          why_es: "Por la noche es at night.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "bad luck",
+          parts: [
+            "Some people think that",
+            "the number 13 brings",
+            "a bad luck.",
+          ],
+          bad: 2,
+          fix: ["bad luck"],
+          why: "Luck не рахується, тому без артикля a.",
+          why_es: "Luck es incontable: no lleva a.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "go under a ladder",
+          parts: ["It is bad luck", "to go under of", "a ladder."],
+          bad: 1,
+          fix: ["to go under"],
+          why: "Після under прийменник of не потрібен.",
+          why_es: "Después de under no va of.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "lanterns",
+          parts: ["At the festival we saw", "many lantern", "in the sky."],
+          bad: 1,
+          fix: ["many lanterns"],
+          why: "Після many — множина.",
+          why_es: "Después de many va el plural.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "visit graves",
+          parts: ["In November, we", "visit to the graves", "of our family."],
+          bad: 1,
+          fix: ["visit the graves"],
+          why: "Після visit прийменник to не потрібен.",
+          why_es: "Visit no lleva la preposición to.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "ancestors",
+          parts: ["My ancestor was", "farmers in a small village."],
+          bad: 0,
+          fix: ["my ancestors were"],
+          why: "Farmers — множина, тому ancestors were.",
+          why_es: "Farmers es plural, así que ancestors were.",
+        },
+        {
+          lesson: "Lesson 1",
+          en: "pass away",
+          parts: ["Her grandmother", "pass away", "last winter."],
+          bad: 1,
+          fix: ["passed away"],
+          why: "Last winter — минулий час: passed away.",
+          why_es: "Last winter es pasado: passed away.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "suburb",
+          parts: ["My family lives", "on a suburb", "of Madrid."],
+          bad: 1,
+          fix: ["in a suburb"],
+          why: "Жити в передмісті — in a suburb.",
+          why_es: "Vivir en las afueras es in a suburb.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "grade",
+          parts: ["I got", "a good degree", "in my English test."],
+          bad: 1,
+          fix: ["a good grade", "a good mark"],
+          why: "Оцінка за тест — grade. Degree — це диплом.",
+          why_es: "La nota es grade. Degree es un título.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "single",
+          parts: ["My aunt is not married.", "She is", "singel."],
+          bad: 2,
+          fix: ["single"],
+          why: "Правильно пишемо single.",
+          why_es: "Se escribe single.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "retired",
+          parts: ["My grandma doesn't work now.", "She is retire."],
+          bad: 1,
+          fix: ["she is retired", "she's retired", "shes retired"],
+          why: "Кажемо be retired.",
+          why_es: "Se dice be retired.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "talkative",
+          parts: ["Our new neighbour is", "very talk.", "He never stops!"],
+          bad: 1,
+          fix: ["very talkative"],
+          why: "Балакучий — прикметник talkative.",
+          why_es: "Hablador es el adjetivo talkative.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "married",
+          parts: ["My cousin", "is married with", "a doctor."],
+          bad: 1,
+          fix: ["is married to"],
+          why: "Бути одруженим з кимось — married to.",
+          why_es: "Estar casado con alguien es married to.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "shy",
+          parts: ["At first, the new girl", "was very shyness."],
+          bad: 1,
+          fix: ["was very shy"],
+          why: "Потрібен прикметник shy, а не іменник.",
+          why_es: "Hace falta el adjetivo shy, no el sustantivo.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "plumber",
+          parts: ["The water is everywhere!", "We need plumber."],
+          bad: 1,
+          fix: ["we need a plumber"],
+          why: "Перед професією в однині потрібен артикль a.",
+          why_es: "Con una profesión en singular se usa a.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "reliable",
+          parts: ["You can trust Max.", "He is", "a very rely person."],
+          bad: 2,
+          fix: ["a very reliable person"],
+          why: "Надійний — прикметник reliable.",
+          why_es: "Fiable es el adjetivo reliable.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "sibling",
+          parts: ["I have", "three sibling:", "two sisters and a brother."],
+          bad: 1,
+          fix: ["three siblings"],
+          why: "Після three — множина: siblings.",
+          why_es: "Después de three va el plural: siblings.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "take care of",
+          parts: ["I have to", "take care for", "my little sister."],
+          bad: 1,
+          fix: ["take care of"],
+          why: "Кажемо take care of.",
+          why_es: "Se dice take care of.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "I have an idea",
+          parts: ["I have a idea!", "Let's go to the park."],
+          bad: 0,
+          fix: ["I have an idea"],
+          why: "Перед голосним звуком — an.",
+          why_es: "Antes de sonido vocálico va an.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "in advance",
+          parts: ["You should buy the tickets", "on advance."],
+          bad: 1,
+          fix: ["in advance"],
+          why: "Заздалегідь — in advance.",
+          why_es: "Con antelación es in advance.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "on the spur of the moment",
+          parts: ["We bought the puppy", "in the spur", "of the moment."],
+          bad: 1,
+          fix: ["on the spur"],
+          why: "Кажемо on the spur of the moment.",
+          why_es: "Se dice on the spur of the moment.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "graduate",
+          parts: ["My brother", "graduated of", "university last year."],
+          bad: 1,
+          fix: ["graduated from"],
+          why: "Закінчити університет — graduate from.",
+          why_es: "Graduarse en la universidad es graduate from.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "I'd love to!",
+          parts: ['"Can you come with us?"', '"Yes,', "I'd love!\""],
+          bad: 2,
+          fix: ["I'd love to", "id love to", "I would love to"],
+          why: "Після love у цій відповіді потрібне to.",
+          why_es: "En esta respuesta hace falta to.",
+        },
+        {
+          lesson: "Lesson 2",
+          en: "Definitely, yes!",
+          parts: ['"Do you want some ice cream?"', '"Definitly,', 'yes!"'],
+          bad: 1,
+          fix: ["definitely"],
+          why: "Правильно пишемо definitely.",
+          why_es: "Se escribe definitely.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "athletic",
+          parts: ["Sara wins every race.", "She is", "very athletics."],
+          bad: 2,
+          fix: ["very athletic"],
+          why: "Прикметник — athletic, без -s.",
+          why_es: "El adjetivo es athletic, sin -s.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "creative",
+          parts: ["Leo makes up great stories.", "He is", "very create."],
+          bad: 2,
+          fix: ["very creative"],
+          why: "Потрібен прикметник creative.",
+          why_es: "Hace falta el adjetivo creative.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "kind",
+          parts: ["It was", "very kind from you", "to help me."],
+          bad: 1,
+          fix: ["very kind of you"],
+          why: "Кажемо kind of you.",
+          why_es: "Se dice kind of you.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "smart",
+          parts: ["Nina is", "the most smart", "girl in our class."],
+          bad: 1,
+          fix: ["the smartest"],
+          why: "Короткий прикметник: the smartest.",
+          why_es: "Adjetivo corto: the smartest.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "hard-working",
+          parts: ["My dad never stops.", "He is", "a very hard-work man."],
+          bad: 2,
+          fix: ["a very hard-working man", "a very hard working man"],
+          why: "Прикметник — hard-working.",
+          why_es: "El adjetivo es hard-working.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "social",
+          parts: ["Emma loves meeting people.", "She is", "very society."],
+          bad: 2,
+          fix: ["very social"],
+          why: "Society — суспільство. Товариський — social.",
+          why_es: "Society es sociedad. Sociable es social.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "popular",
+          parts: ["This song is", "very popular between", "children."],
+          bad: 1,
+          fix: ["very popular with", "very popular among"],
+          why: "Популярний серед когось — popular with.",
+          why_es: "Popular entre alguien es popular with.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "intelligent",
+          parts: ["Dolphins are", "very intelligence", "animals."],
+          bad: 1,
+          fix: ["very intelligent"],
+          why: "Перед іменником потрібен прикметник intelligent.",
+          why_es: "Antes del sustantivo va el adjetivo intelligent.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "naughty",
+          parts: ["The dog naughty", "ate my homework."],
+          bad: 0,
+          fix: ["the naughty dog"],
+          why: "Прикметник стоїть перед іменником.",
+          why_es: "El adjetivo va antes del sustantivo.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "quiet",
+          parts: ["Please", "be quite.", "The baby is sleeping."],
+          bad: 1,
+          fix: ["be quiet"],
+          why: "Тихий — quiet. Quite означає «досить».",
+          why_es: "Callado es quiet. Quite significa «bastante».",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "play chess",
+          parts: ["After school, I", "play the chess", "with my friend."],
+          bad: 1,
+          fix: ["play chess"],
+          why: "З назвами ігор артикль the не потрібен.",
+          why_es: "Con los juegos no se usa the.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "step-brother",
+          parts: ["Tom is my stepdad's son,", "so he is", "my step-sister."],
+          bad: 2,
+          fix: ["my step-brother", "my stepbrother", "my step brother"],
+          why: "Про хлопця кажемо step-brother.",
+          why_es: "Para un chico se dice step-brother.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "step-mother",
+          parts: ["My dad's new wife", "is my step-father."],
+          bad: 1,
+          fix: ["is my step-mother", "is my stepmother", "is my step mother"],
+          why: "Дружина тата — step-mother.",
+          why_es: "La mujer de mi padre es mi step-mother.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "judge",
+          parts: ["In court,", "the judges decides", "who is right."],
+          bad: 1,
+          fix: ["the judge decides"],
+          why: "Один суддя: the judge decides.",
+          why_es: "Un solo juez: the judge decides.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "lawyer",
+          parts: ["My uncle", "works as lawyer", "in a big city."],
+          bad: 1,
+          fix: ["works as a lawyer"],
+          why: "Перед професією потрібен артикль a.",
+          why_es: "Con las profesiones se usa a.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "slim",
+          parts: ["He runs every day,", "so he is", "slim and tallness."],
+          bad: 2,
+          fix: ["slim and tall"],
+          why: "Після is потрібні прикметники: slim and tall.",
+          why_es: "Después de is van adjetivos: slim and tall.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "stage",
+          parts: ["The actors are", "in the stage", "now."],
+          bad: 1,
+          fix: ["on the stage", "on stage"],
+          why: "На сцені — on stage.",
+          why_es: "En el escenario es on stage.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "appearance",
+          parts: ["The twins look the same.", "They have", "a similar appear."],
+          bad: 2,
+          fix: ["a similar appearance"],
+          why: "Зовнішність — іменник appearance.",
+          why_es: "Aspecto es el sustantivo appearance.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "male",
+          parts: ["Is your cat", "female or man?"],
+          bad: 1,
+          fix: ["female or male"],
+          why: "Про стать кажемо male, а не man.",
+          why_es: "Para el sexo se dice male, no man.",
+        },
+        {
+          lesson: "Lesson 3",
+          en: "female",
+          parts: [
+            "The team has two male players",
+            "and",
+            "three woman players.",
+          ],
+          bad: 2,
+          fix: ["three female players"],
+          why: "Перед іменником кажемо female players.",
+          why_es: "Antes del sustantivo se dice female players.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "borrow",
+          parts: ["Can I", "lend", "your ruler, please?"],
+          bad: 1,
+          fix: ["borrow"],
+          why: "Borrow — брати на час, lend — давати.",
+          why_es: "Borrow es tomar prestado; lend es prestar.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "noon",
+          parts: ["We eat lunch", "in noon", "every day."],
+          bad: 1,
+          fix: ["at noon"],
+          why: "З noon вживаємо at.",
+          why_es: "Con noon se usa at.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "midnight",
+          parts: ["The party finished", "on midnight."],
+          bad: 1,
+          fix: ["at midnight"],
+          why: "З midnight вживаємо at.",
+          why_es: "Con midnight se usa at.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "schedule",
+          parts: ["I have", "a very busy scheduler", "this week."],
+          bad: 1,
+          fix: ["a very busy schedule"],
+          why: "Розклад — schedule, без -r.",
+          why_es: "Horario es schedule, sin -r.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "make crafts",
+          parts: ["On Sundays we", "do crafts of paper", "with Grandma."],
+          bad: 1,
+          fix: [
+            "make crafts from paper",
+            "make crafts with paper",
+            "make paper crafts",
+          ],
+          why: "Кажемо make crafts from paper.",
+          why_es: "Decimos make crafts from paper.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "tryout",
+          parts: ["Ben is nervous because", "the tryout are", "tomorrow."],
+          bad: 1,
+          fix: ["the tryout is"],
+          why: "Один відбір — однина: the tryout is.",
+          why_es: "Una sola prueba: singular, the tryout is.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "adult",
+          parts: ["My brother is 20, so", "he is a adult."],
+          bad: 1,
+          fix: ["he is an adult", "hes an adult", "he's an adult"],
+          why: "Перед голосним звуком — an.",
+          why_es: "Antes de sonido vocálico va an.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "solve",
+          parts: ["Nobody could", "solve to the puzzle."],
+          bad: 1,
+          fix: ["solve the puzzle"],
+          why: "Після solve прийменник не потрібен.",
+          why_es: "Solve no lleva preposición.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "novel",
+          parts: ["My dad is", "writing novel", "about the sea."],
+          bad: 1,
+          fix: ["writing a novel"],
+          why: "Перед novel в однині потрібен артикль a.",
+          why_es: "Novel en singular necesita artículo.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "adventurous",
+          parts: [
+            "Lucy is very",
+            "adventure",
+            ". She loves climbing mountains.",
+          ],
+          bad: 1,
+          fix: ["adventurous"],
+          why: "Після very потрібен прикметник adventurous.",
+          why_es: "Después de very va el adjetivo adventurous.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "strategy games",
+          parts: ["My cousin likes", "playing strategy game."],
+          bad: 1,
+          fix: ["playing strategy games"],
+          why: "Говоримо про ігри загалом — множина.",
+          why_es: "Hablando en general se usa el plural.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "willow",
+          parts: ["There is", "an willow", "near the lake."],
+          bad: 1,
+          fix: ["a willow"],
+          why: "Willow починається з приголосного — a.",
+          why_es: "Willow empieza por consonante: a.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "flip in the air",
+          parts: ["The acrobat can", "flip on the air."],
+          bad: 1,
+          fix: ["flip in the air"],
+          why: "У повітрі — in the air.",
+          why_es: "En el aire es in the air.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "do experiments",
+          parts: ["Today we are going to", "make experiments", "in the lab."],
+          bad: 1,
+          fix: ["do experiments"],
+          why: "З experiments вживаємо do.",
+          why_es: "Con experiments se usa do.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "record videos",
+          parts: ["She likes to", "record videoes", "of her cat."],
+          bad: 1,
+          fix: ["record videos"],
+          why: "Множина від video — videos.",
+          why_es: "El plural de video es videos.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "look after",
+          parts: ["I", "look for", "my sister when Mum is at work."],
+          bad: 1,
+          fix: ["look after"],
+          why: "Look for — шукати, look after — доглядати.",
+          why_es: "Look for es buscar; look after es cuidar.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "design buildings",
+          parts: ["My uncle", "design buildings", "for a living."],
+          bad: 1,
+          fix: ["designs buildings"],
+          why: "He / she / my uncle — дієслово з -s.",
+          why_es: "En tercera persona el verbo lleva -s.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "deliver water",
+          parts: ["These trucks", "deliver water for", "the villages."],
+          bad: 1,
+          fix: ["deliver water to"],
+          why: "Доставляти кудись — deliver to.",
+          why_es: "Se dice deliver water to.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "practise sports",
+          parts: ["I", "practise sports in", "Mondays and Fridays."],
+          bad: 1,
+          fix: ["practise sports on", "practice sports on"],
+          why: "З днями тижня — on.",
+          why_es: "Con los días de la semana va on.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "primary school teacher",
+          parts: ["Anna wants to be", "primary school teacher."],
+          bad: 1,
+          fix: ["a primary school teacher"],
+          why: "Перед професією потрібен артикль a.",
+          why_es: "Con las profesiones se usa el artículo a.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "ambulance driver",
+          parts: ["My neighbour is", "a driver ambulance."],
+          bad: 1,
+          fix: ["an ambulance driver"],
+          why: "Спочатку ambulance, потім driver, артикль an.",
+          why_es: "Primero ambulance y luego driver, con an.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "expect",
+          parts: ["I", "expect that she comes", "soon."],
+          bad: 1,
+          fix: ["expect her to come"],
+          why: "Кажемо expect somebody to do something.",
+          why_es: "Se dice expect somebody to do something.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "warm up",
+          parts: ["The players", "warm up themself", "before the match."],
+          bad: 1,
+          fix: ["warm up"],
+          why: "Warm up не потребує themselves.",
+          why_es: "Warm up no necesita pronombre reflexivo.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "delivery",
+          parts: ["The shop offers", "free deliver."],
+          bad: 1,
+          fix: ["free delivery"],
+          why: "Іменник — delivery, дієслово — deliver.",
+          why_es: "El sustantivo es delivery; el verbo, deliver.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "kennel",
+          parts: ["The dog is sleeping", "on its kennel."],
+          bad: 1,
+          fix: ["in its kennel"],
+          why: "Всередині будки — in.",
+          why_es: "Dentro de la caseta es in.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "hand in",
+          parts: ["You must", "hand on", "your project on Monday."],
+          bad: 1,
+          fix: ["hand in"],
+          why: "Здати роботу — hand in.",
+          why_es: "Entregar un trabajo es hand in.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "tired",
+          parts: ["After the long walk", "I was very tiring."],
+          bad: 1,
+          fix: ["i was very tired"],
+          why: "Про відчуття людини — tired, а не tiring.",
+          why_es: "Para cómo se siente alguien: tired, no tiring.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "work long hours",
+          parts: ["Nurses often", "work long times."],
+          bad: 1,
+          fix: ["work long hours"],
+          why: "Кажемо work long hours.",
+          why_es: "Se dice work long hours.",
+        },
+        {
+          lesson: "Lesson 4",
+          en: "warehouse",
+          parts: ["My dad works", "on a warehouse."],
+          bad: 1,
+          fix: ["in a warehouse", "at a warehouse"],
+          why: "Працювати на складі — in a warehouse.",
+          why_es: "Se dice work in a warehouse.",
+        },
+      ];
+
+      const SITS = [
+        {
+          lesson: "Lesson 1",
+          en: "costume",
+          text: "You are going to a party. You want special clothes to look like a pirate. What do you need?",
+          uk: "Ти йдеш на вечірку й хочеш особливий одяг, щоб виглядати піратом.",
+          es: "Vas a una fiesta y quieres ropa especial para parecer un pirata.",
+          wrong: ["pumpkin", "skeleton", "spider web"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "pumpkin",
+          text: "It is big, round and orange. People cut a face in it in October. What is it?",
+          uk: "Він великий, круглий і помаранчевий. У жовтні на ньому вирізають обличчя.",
+          es: "Es grande, redonda y naranja. En octubre le tallan una cara.",
+          wrong: ["lanterns", "costume", "skeleton"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "witch",
+          text: "In stories, she has a pointed hat, flies on a broom and makes magic. Who is she?",
+          uk: "У казках вона має гострий капелюх, літає на мітлі й чаклує.",
+          es: "En los cuentos lleva sombrero de pico, vuela en escoba y hace magia.",
+          wrong: ["ghost", "skeleton", "ancestors"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "haunted house",
+          text: "People say that strange noises come from this old building because spirits live there. What is it?",
+          uk: "Кажуть, що в цій старій будівлі чути дивні звуки, бо там живуть духи.",
+          es: "Dicen que en este edificio viejo se oyen ruidos raros porque allí viven espíritus.",
+          wrong: ["spider web", "pumpkin", "lanterns"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "ghost",
+          text: "In a film, you see a white shape that can walk through walls. What is it?",
+          uk: "У фільмі біла постать проходить крізь стіни.",
+          es: "En una película, una figura blanca atraviesa las paredes.",
+          wrong: ["witch", "skeleton", "pumpkin"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "skeleton",
+          text: "It is all the bones inside a body. What is it?",
+          uk: "Це всі кістки всередині тіла.",
+          es: "Son todos los huesos que hay dentro del cuerpo.",
+          wrong: ["ghost", "costume", "spider web"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "dress up",
+          text: "Before the party, you put on special clothes to look like a vampire. What do you do?",
+          uk: "Перед вечіркою ти вдягаєш особливий одяг, щоб бути схожим на вампіра.",
+          es: "Antes de la fiesta te pones ropa especial para parecer un vampiro.",
+          wrong: ["feel scared", "visit graves", "sweep at night"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "feel scared",
+          text: "You are alone, it is dark and you hear a strange noise. What happens to you?",
+          uk: "Ти сам, темно, і чути дивний звук.",
+          es: "Estás solo, está oscuro y oyes un ruido raro.",
+          wrong: ["dress up", "pass away", "break a mirror"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "spider web",
+          text: "A small animal with eight legs makes it to catch flies. What is it?",
+          uk: "Маленька тварина з вісьмома лапами робить це, щоб ловити мух.",
+          es: "Un animalito de ocho patas la hace para atrapar moscas.",
+          wrong: ["haunted house", "lanterns", "skeleton"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "break a mirror",
+          text: "A ball hits the glass where you see your face, and it cracks into pieces. What did the ball do?",
+          uk: "М'яч влучив у скло, в яке ти дивишся на себе, і воно розбилося. Що зробив м'яч?",
+          es: "Un balón golpea el cristal donde te miras y se rompe en pedazos. ¿Qué ha hecho?",
+          wrong: ["go under a ladder", "sweep at night", "visit graves"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "sweep at night",
+          text: "It is ten o'clock in the evening and someone is cleaning the floor with a broom. What is this action?",
+          uk: "Десята вечора, і хтось прибирає підлогу мітлою.",
+          es: "Son las diez de la noche y alguien limpia el suelo con una escoba.",
+          wrong: ["break a mirror", "go under a ladder", "dress up"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "bad luck",
+          text: "You lose your keys, miss the bus and fall in one day. What do you have?",
+          uk: "За один день ти загубив ключі, пропустив автобус і впав.",
+          es: "En un día pierdes las llaves, se te escapa el autobús y te caes.",
+          wrong: ["ancestors", "lanterns", "costume"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "go under a ladder",
+          text: "A painter is up on a ladder. You walk below it, not around it. What do you do?",
+          uk: "Маляр стоїть на драбині, а ти проходиш під нею, не обходячи.",
+          es: "Un pintor está subido a una escalera y tú pasas por debajo sin rodearla.",
+          wrong: ["break a mirror", "sweep at night", "visit graves"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "lanterns",
+          text: "They are lights inside paper or glass. People carry them at night festivals. What are they?",
+          uk: "Це вогники в папері чи склі, які носять на нічних святах.",
+          es: "Son luces dentro de papel o cristal que se llevan en las fiestas nocturnas.",
+          wrong: ["ancestors", "pumpkin", "spider web"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "visit graves",
+          text: "A family goes to the cemetery to leave flowers for relatives who died. What do they do?",
+          uk: "Родина йде на кладовище, щоб покласти квіти померлим родичам.",
+          es: "Una familia va al cementerio a dejar flores a sus familiares fallecidos.",
+          wrong: ["dress up", "go under a ladder", "sweep at night"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "ancestors",
+          text: "They are the people in your family who lived long before you. Who are they?",
+          uk: "Це люди з твоєї родини, які жили задовго до тебе.",
+          es: "Son las personas de tu familia que vivieron mucho antes que tú.",
+          wrong: ["witch", "ghost", "lanterns"],
+        },
+        {
+          lesson: "Lesson 1",
+          en: "pass away",
+          text: "You want to say politely that a very old person is going to die. Which phrase do you use?",
+          uk: "Ти хочеш ввічливо сказати, що дуже стара людина помре.",
+          es: "Quieres decir de forma suave que una persona muy anciana va a morir.",
+          wrong: ["feel scared", "dress up", "visit graves"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "suburb",
+          text: "It is an area with houses outside the city centre, where people live. What is it?",
+          uk: "Це район із будинками за межами центру міста.",
+          es: "Es una zona de casas fuera del centro de la ciudad.",
+          wrong: ["grade", "plumber", "sibling"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "grade",
+          text: "Your teacher writes a number or a letter on your test. What is it?",
+          uk: "Вчитель ставить на твоєму тесті цифру або букву.",
+          es: "El profesor escribe un número o una letra en tu examen.",
+          wrong: ["suburb", "graduate", "I have an idea"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "single",
+          text: "Paul doesn't have a wife or a girlfriend. What is Paul?",
+          uk: "У Пола немає ні дружини, ні дівчини.",
+          es: "Paul no tiene mujer ni novia.",
+          wrong: ["married", "retired", "talkative"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "retired",
+          text: "Mrs Brown is 70. She stopped working years ago. What is she?",
+          uk: "Місіс Браун 70, і вона вже багато років не працює.",
+          es: "La señora Brown tiene 70 años y dejó de trabajar hace tiempo.",
+          wrong: ["single", "shy", "reliable"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "talkative",
+          text: "Lily speaks all the time, even during films. What is she like?",
+          uk: "Лілі говорить увесь час, навіть під час фільмів.",
+          es: "Lily habla todo el tiempo, incluso durante las películas.",
+          wrong: ["shy", "reliable", "retired"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "married",
+          text: "Tom and Anna had a wedding. Now they are husband and wife. What are they?",
+          uk: "Том і Анна відгуляли весілля й тепер чоловік і дружина.",
+          es: "Tom y Anna celebraron su boda y ahora son marido y mujer.",
+          wrong: ["single", "retired", "shy"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "shy",
+          text: "Mia's face goes red when she has to speak to new people. What is she like?",
+          uk: "Мія червоніє, коли треба говорити з незнайомими людьми.",
+          es: "Mia se pone roja cuando tiene que hablar con gente nueva.",
+          wrong: ["talkative", "reliable", "married"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "plumber",
+          text: "Your shower doesn't work and there is water on the floor. Who do you call?",
+          uk: "Душ зламався, і на підлозі вода. Кого ти покличеш?",
+          es: "La ducha no funciona y hay agua en el suelo. ¿A quién llamas?",
+          wrong: ["sibling", "grade", "suburb"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "reliable",
+          text: "Sam always does what he promises. What is he like?",
+          uk: "Сем завжди робить те, що обіцяє.",
+          es: "Sam siempre hace lo que promete.",
+          wrong: ["shy", "talkative", "single"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "sibling",
+          text: "It is one word for a brother or a sister. What is it?",
+          uk: "Це одне слово для брата або сестри.",
+          es: "Es una sola palabra para hermano o hermana.",
+          wrong: ["plumber", "suburb", "grade"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "take care of",
+          text: "Your dog is ill. You give it water, food and medicine. What do you do for your dog?",
+          uk: "Твій пес хворіє, і ти даєш йому воду, їжу та ліки.",
+          es: "Tu perro está enfermo y le das agua, comida y medicina.",
+          wrong: ["graduate", "I have an idea", "in advance"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "I have an idea",
+          text: "Your friends are bored. Suddenly you think of a great game. What do you say first?",
+          uk: "Друзям нудно, і ти раптом придумав чудову гру. Що скажеш спочатку?",
+          es: "Tus amigos se aburren y de pronto se te ocurre un juego genial. ¿Qué dices primero?",
+          wrong: ["I'd love to!", "Definitely, yes!", "in advance"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "in advance",
+          text: "You pay for the cinema tickets a week before the film. How do you pay?",
+          uk: "Ти платиш за квитки в кіно за тиждень до сеансу.",
+          es: "Pagas las entradas del cine una semana antes de la película.",
+          wrong: [
+            "on the spur of the moment",
+            "I have an idea",
+            "Definitely, yes!",
+          ],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "on the spur of the moment",
+          text: "You had no plans, but suddenly you decided to go to the beach. How did you decide?",
+          uk: "Планів не було, але ти раптом вирішив поїхати на пляж.",
+          es: "No tenías planes, pero de repente decidiste ir a la playa.",
+          wrong: ["in advance", "I'd love to!", "take care of"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "graduate",
+          text: "Kate is finishing her last year at university and will get her diploma. What will she do?",
+          uk: "Кейт закінчує останній курс і отримає диплом.",
+          es: "Kate está en su último año de universidad y recibirá su título.",
+          wrong: ["take care of", "grade", "retired"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "I'd love to!",
+          text: 'A friend asks, "Would you like to come to the zoo with me?" You are happy to go. What do you say?',
+          uk: "Друг кличе тебе в зоопарк, і ти радо погоджуєшся.",
+          es: "Un amigo te invita al zoo y te apetece mucho ir.",
+          wrong: ["I have an idea", "in advance", "on the spur of the moment"],
+        },
+        {
+          lesson: "Lesson 2",
+          en: "Definitely, yes!",
+          text: 'A friend asks, "Is pizza good?" You are 100% sure that it is. What do you answer?',
+          uk: "Друг питає, чи смачна піца. Ти впевнений на сто відсотків.",
+          es: "Un amigo pregunta si la pizza está buena. Estás seguro al cien por cien.",
+          wrong: ["I have an idea", "in advance", "take care of"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "athletic",
+          text: "Jack is strong and very good at all sports. What is he like?",
+          uk: "Джек сильний і добре грає в усі види спорту.",
+          es: "Jack es fuerte y se le dan muy bien todos los deportes.",
+          wrong: ["quiet", "naughty", "kind"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "creative",
+          text: "Zoe always has new ideas and invents her own games. What is she like?",
+          uk: "Зої завжди має нові ідеї й вигадує власні ігри.",
+          es: "Zoe siempre tiene ideas nuevas e inventa sus propios juegos.",
+          wrong: ["athletic", "quiet", "slim"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "kind",
+          text: "Ben shares his lunch and helps people who are sad. What is he like?",
+          uk: "Бен ділиться обідом і допомагає тим, кому сумно.",
+          es: "Ben comparte su comida y ayuda a quien está triste.",
+          wrong: ["naughty", "athletic", "slim"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "smart",
+          text: "Amy understands new things very quickly and finds clever answers. What is she?",
+          uk: "Емі дуже швидко все розуміє й знаходить влучні відповіді.",
+          es: "Amy entiende las cosas muy rápido y encuentra respuestas ingeniosas.",
+          wrong: ["slim", "naughty", "athletic"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "hard-working",
+          text: "Omar studies every evening and never gives up on a task. What is he like?",
+          uk: "Омар учиться щовечора й ніколи не кидає завдання.",
+          es: "Omar estudia todas las tardes y nunca deja una tarea a medias.",
+          wrong: ["naughty", "popular", "slim"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "social",
+          text: "Lucy enjoys being with people and talking to everyone at parties. What is she like?",
+          uk: "Люсі любить бути з людьми й на вечірках розмовляє з усіма.",
+          es: "A Lucy le gusta estar con gente y habla con todos en las fiestas.",
+          wrong: ["quiet", "slim", "hard-working"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "popular",
+          text: "Everybody at school knows Leo and likes him. What is he?",
+          uk: "Лео знають і люблять усі в школі.",
+          es: "Todos en el colegio conocen a Leo y les cae bien.",
+          wrong: ["quiet", "naughty", "slim"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "intelligent",
+          text: "This scientist can understand very difficult ideas. What is she like?",
+          uk: "Ця вчена здатна зрозуміти дуже складні ідеї.",
+          es: "Esta científica es capaz de entender ideas muy difíciles.",
+          wrong: ["athletic", "naughty", "slim"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "naughty",
+          text: "A little boy throws food and doesn't listen to his parents. What is he?",
+          uk: "Маленький хлопчик кидається їжею й не слухає батьків.",
+          es: "Un niño pequeño tira la comida y no hace caso a sus padres.",
+          wrong: ["kind", "quiet", "hard-working"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "quiet",
+          text: "Dan sits in the corner and says almost nothing. What is he like?",
+          uk: "Ден сидить у кутку й майже нічого не говорить.",
+          es: "Dan se sienta en un rincón y casi no dice nada.",
+          wrong: ["social", "popular", "athletic"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "play chess",
+          text: "You move a king and a queen on a black and white board. What do you do?",
+          uk: "Ти пересуваєш короля й ферзя по чорно-білій дошці.",
+          es: "Mueves un rey y una reina por un tablero blanco y negro.",
+          wrong: ["stage", "athletic", "judge"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "step-brother",
+          text: "Your mum's new husband has a son. Who is this boy to you?",
+          uk: "У нового чоловіка твоєї мами є син. Хто він тобі?",
+          es: "El nuevo marido de tu madre tiene un hijo. ¿Qué es de ti?",
+          wrong: ["step-mother", "judge", "lawyer"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "step-mother",
+          text: "Your dad married again. Who is his new wife to you?",
+          uk: "Тато одружився вдруге. Хто тобі його нова дружина?",
+          es: "Tu padre se ha vuelto a casar. ¿Qué es de ti su nueva mujer?",
+          wrong: ["step-brother", "judge", "lawyer"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "judge",
+          text: "This person sits at the front of the court and decides what happens. Who is it?",
+          uk: "Ця людина сидить на чолі суду й виносить рішення.",
+          es: "Esta persona preside el juicio y decide lo que pasa.",
+          wrong: ["lawyer", "step-brother", "stage"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "lawyer",
+          text: "You have a problem with the law. This person gives you advice and speaks for you in court. Who is it?",
+          uk: "Ця людина дає юридичні поради й захищає тебе в суді.",
+          es: "Esta persona te aconseja sobre la ley y habla por ti en el juicio.",
+          wrong: ["judge", "step-mother", "stage"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "slim",
+          text: "Maria is thin in a nice, healthy way. What is she?",
+          uk: "Марія струнка, гарної здорової статури.",
+          es: "María es delgada de una forma bonita y sana.",
+          wrong: ["naughty", "intelligent", "quiet"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "stage",
+          text: "Actors stand on it in a theatre so that everyone can see them. What is it?",
+          uk: "У театрі актори стоять на ній, щоб усі їх бачили.",
+          es: "En el teatro los actores se ponen encima para que todos los vean.",
+          wrong: ["judge", "appearance", "play chess"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "appearance",
+          text: "It is the way a person looks: height, hair, eyes and clothes. What is it?",
+          uk: "Це те, який людина має вигляд: зріст, волосся, очі, одяг.",
+          es: "Es cómo se ve una persona: altura, pelo, ojos y ropa.",
+          wrong: ["stage", "female", "judge"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "male",
+          text: "A farm has a new baby goat. It is a boy, not a girl. What is it?",
+          uk: "На фермі народилося козеня, і це хлопчик.",
+          es: "En la granja ha nacido un cabrito y es macho.",
+          wrong: ["female", "slim", "lawyer"],
+        },
+        {
+          lesson: "Lesson 3",
+          en: "female",
+          text: "The doctor is a woman. On the form, which word describes her sex?",
+          uk: "Лікар — жінка. Яким словом в анкеті позначити її стать?",
+          es: "El médico es una mujer. ¿Qué palabra indica su sexo en el formulario?",
+          wrong: ["male", "step-mother", "appearance"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "borrow",
+          text: "You forgot your dictionary. You want to use your friend's dictionary and give it back later. What do you want to do?",
+          uk: "Ти забув словник і хочеш узяти словник друга, а потім повернути.",
+          es: "Olvidaste tu diccionario y quieres usar el de tu amigo y devolverlo después.",
+          wrong: ["solve", "hand in", "expect"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "noon",
+          text: "It is twelve o'clock in the day and the sun is high. What time is it?",
+          uk: "Дванадцята година дня, сонце високо.",
+          es: "Son las doce del día y el sol está alto.",
+          wrong: ["midnight", "schedule", "delivery"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "midnight",
+          text: "It is twelve o'clock at night. Everyone is sleeping. What time is it?",
+          uk: "Дванадцята година ночі, всі сплять.",
+          es: "Son las doce de la noche y todos duermen.",
+          wrong: ["noon", "schedule", "tryout"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "schedule",
+          text: "You look at a list that shows the day and time of all your lessons. What is it?",
+          uk: "Ти дивишся на список, де вказано дні й години всіх уроків.",
+          es: "Miras una lista con el día y la hora de todas tus clases.",
+          wrong: ["novel", "delivery", "warehouse"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "make crafts",
+          text: "You have paper, scissors and glue. You want to create a small present with your hands. What do you do?",
+          uk: "У тебе є папір, ножиці й клей, і ти хочеш зробити подарунок своїми руками.",
+          es: "Tienes papel, tijeras y pegamento y quieres crear un regalo con las manos.",
+          wrong: ["do experiments", "record videos", "design buildings"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "tryout",
+          text: "Before you can join the basketball team, the coach watches you play. What is this event called?",
+          uk: "Перш ніж тебе візьмуть у команду, тренер дивиться, як ти граєш.",
+          es: "Antes de entrar en el equipo, el entrenador te ve jugar.",
+          wrong: ["schedule", "delivery", "novel"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "adult",
+          text: "Your sister is 25 years old. She is not a child. What is she?",
+          uk: "Твоїй сестрі 25 років, вона вже не дитина.",
+          es: "Tu hermana tiene 25 años; ya no es una niña.",
+          wrong: ["primary school teacher", "ambulance driver", "novel"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "solve",
+          text: "You have a difficult puzzle and you want to find the answer. What do you want to do with it?",
+          uk: "У тебе складна головоломка, і ти хочеш знайти відповідь.",
+          es: "Tienes un rompecabezas difícil y quieres encontrar la solución.",
+          wrong: ["borrow", "hand in", "expect"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "novel",
+          text: "It is a long book with a story that the writer invented. What is it?",
+          uk: "Це довга книжка з вигаданою історією.",
+          es: "Es un libro largo con una historia inventada.",
+          wrong: ["schedule", "willow", "kennel"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "adventurous",
+          text: "Max loves exploring caves and trying strange food. What is he like?",
+          uk: "Макс любить досліджувати печери й куштувати незвичну їжу.",
+          es: "A Max le encanta explorar cuevas y probar comida rara.",
+          wrong: ["tired", "adult", "ambulance driver"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "strategy games",
+          text: "You like games where you must think and plan every move. What do you like?",
+          uk: "Тобі подобаються ігри, де треба думати й планувати кожен хід.",
+          es: "Te gustan los juegos en los que hay que pensar y planear cada movimiento.",
+          wrong: ["make crafts", "record videos", "do experiments"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "willow",
+          text: "You see a tree near a river. It has very long, thin branches that hang down. What tree is it?",
+          uk: "Біля річки росте дерево з довгими тонкими гілками, що звисають донизу.",
+          es: "Junto al río hay un árbol con ramas largas y finas que cuelgan.",
+          wrong: ["kennel", "warehouse", "novel"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "flip in the air",
+          text: "A gymnast jumps, turns upside down and lands on her feet. What can she do?",
+          uk: "Гімнастка стрибає, перевертається догори ногами й приземляється на ноги.",
+          es: "Una gimnasta salta, gira boca abajo y cae de pie.",
+          wrong: ["warm up", "make crafts", "work long hours"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "do experiments",
+          text: "Scientists in a lab mix things to see what happens. What do they do?",
+          uk: "Науковці в лабораторії змішують речовини, щоб побачити, що буде.",
+          es: "Los científicos mezclan cosas en el laboratorio para ver qué pasa.",
+          wrong: ["make crafts", "design buildings", "deliver water"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "record videos",
+          text: "You use a camera to film your friends, so you can watch it later. What do you do?",
+          uk: "Ти знімаєш друзів на камеру, щоб подивитися потім.",
+          es: "Filmas a tus amigos con una cámara para verlo después.",
+          wrong: ["do experiments", "practise sports", "make crafts"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "look after",
+          text: "Your neighbours are on holiday. You feed their cat and take care of it. What do you do with the cat?",
+          uk: "Сусіди у відпустці, а ти годуєш їхнього кота й дбаєш про нього.",
+          es: "Tus vecinos están de vacaciones y tú das de comer a su gato y lo atiendes.",
+          wrong: ["borrow", "expect", "hand in"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "design buildings",
+          text: "An architect draws plans for new houses and schools. What is the architect's job?",
+          uk: "Архітектор креслить плани нових будинків і шкіл.",
+          es: "Un arquitecto dibuja planos de casas y colegios nuevos.",
+          wrong: ["deliver water", "do experiments", "make crafts"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "deliver water",
+          text: "A man drives a truck and brings drinking water to people's homes. What does he do?",
+          uk: "Чоловік на вантажівці привозить людям додому питну воду.",
+          es: "Un hombre lleva en camión agua potable a las casas.",
+          wrong: ["design buildings", "warm up", "record videos"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "practise sports",
+          text: "Tom plays football on Monday and goes swimming on Friday. What does he do?",
+          uk: "Том у понеділок грає у футбол, а в п’ятницю плаває.",
+          es: "Tom juega al fútbol el lunes y va a nadar el viernes.",
+          wrong: ["make crafts", "do experiments", "record videos"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "primary school teacher",
+          text: "Her job is to teach young children to read and count at school. Who is she?",
+          uk: "Вона вчить маленьких дітей у школі читати й рахувати.",
+          es: "Enseña a niños pequeños a leer y contar en el colegio.",
+          wrong: ["ambulance driver", "adult", "delivery"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "ambulance driver",
+          text: "His job is to take sick and injured people to hospital in a special vehicle. Who is he?",
+          uk: "Він возить хворих і поранених до лікарні на спеціальній машині.",
+          es: "Lleva a enfermos y heridos al hospital en un vehículo especial.",
+          wrong: ["primary school teacher", "warehouse", "delivery"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "expect",
+          text: "You ordered a present and you think it will arrive today. What do you do?",
+          uk: "Ти замовив подарунок і вважаєш, що він прибуде сьогодні.",
+          es: "Pediste un regalo y crees que llegará hoy.",
+          wrong: ["borrow", "solve", "look after"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "warm up",
+          text: "Before a race, you jog slowly and move your arms and legs. What do you do?",
+          uk: "Перед забігом ти повільно біжиш і розминаєш руки й ноги.",
+          es: "Antes de una carrera trotas despacio y mueves brazos y piernas.",
+          wrong: ["hand in", "flip in the air", "look after"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "delivery",
+          text: "A man brings the new sofa you bought to your house. What is this service?",
+          uk: "Чоловік привозить тобі додому куплений диван. Як називається ця послуга?",
+          es: "Un hombre te trae a casa el sofá que compraste. ¿Qué servicio es?",
+          wrong: ["warehouse", "tryout", "schedule"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "kennel",
+          text: "It is a small house outside where a dog can sleep. What is it?",
+          uk: "Це маленький будиночок надворі, де спить собака.",
+          es: "Es una casita fuera donde duerme un perro.",
+          wrong: ["warehouse", "willow", "novel"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "hand in",
+          text: "Your essay is ready. You give it to your teacher. What do you do?",
+          uk: "Твій твір готовий, і ти віддаєш його вчителю.",
+          es: "Tu redacción está lista y se la das al profesor.",
+          wrong: ["borrow", "solve", "warm up"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "tired",
+          text: "You played all day and now you only want to sleep. How do you feel?",
+          uk: "Ти грався весь день і тепер хочеш лише спати.",
+          es: "Has jugado todo el día y ahora solo quieres dormir.",
+          wrong: ["adventurous", "adult", "noon"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "work long hours",
+          text: "Dad starts work at seven in the morning and finishes at nine at night. What does he do?",
+          uk: "Тато починає працювати о сьомій ранку, а закінчує о дев’ятій вечора.",
+          es: "Papá empieza a trabajar a las siete y termina a las nueve de la noche.",
+          wrong: ["practise sports", "design buildings", "warm up"],
+        },
+        {
+          lesson: "Lesson 4",
+          en: "warehouse",
+          text: "It is a very big building where a company keeps boxes of products. What is it?",
+          uk: "Це величезна будівля, де фірма зберігає коробки з товарами.",
+          es: "Es un edificio muy grande donde una empresa guarda cajas de productos.",
+          wrong: ["kennel", "delivery", "schedule"],
+        },
+      ];
+
+      /* Lesson 4 categories are built from each card's "kind" */
+      {
+        const K = [
+          ["time", "Time and plans", "Tiempo y planes"],
+          ["jobs", "Jobs and work", "Profesiones y trabajo"],
+          ["study", "School and study", "Colegio y estudios"],
+          ["hobby", "Hobbies and sport", "Aficiones y deporte"],
+          [
+            "people",
+            "People, animals, nature",
+            "Personas, animales y naturaleza",
+          ],
+        ];
+        SORTS.push({
+          lesson: "Lesson 4",
+          title: "Time, work, school and hobbies",
+          title_es: "Tiempo, trabajo, colegio y aficiones",
+          cats_es: K.map((k) => k[2]),
+          cats: Object.fromEntries(
+            K.map((k) => [
+              k[1],
+              CARDS.filter(
+                (c) => c.lesson === "Lesson 4" && c.kind === k[0],
+              ).map((c) => c.en),
+            ]),
+          ),
+        });
+      }
       /* ═══════════ END DATA ═══════════ */
 
       const I18N = {
@@ -2062,6 +3969,12 @@
           exForkS: "pick all",
           exSort: "Categories",
           exSortS: "sort in groups",
+          exFix: "Mistakes",
+          exFixS: "find and fix",
+          exSit: "Situations",
+          exSitS: "choose the phrase",
+          fixTap: "Tap the part with the mistake.",
+          fixType: "Write that part correctly.",
           phrasesLbl: "Phrases",
           scopeAll: "All phrases",
           scopeReview: "Review only ({0})",
@@ -2200,6 +4113,12 @@
           exForkS: "elige todas",
           exSort: "Categorías",
           exSortS: "ordena por grupos",
+          exFix: "Errores",
+          exFixS: "busca y corrige",
+          exSit: "Situaciones",
+          exSitS: "elige la frase",
+          fixTap: "Toca la parte que tiene el error.",
+          fixType: "Escribe esa parte correctamente.",
           phrasesLbl: "Frases",
           scopeAll: "Todas las frases",
           scopeReview: "Solo repaso ({0})",
@@ -2591,7 +4510,7 @@
       }
       function renderView() {
         $("#view").innerHTML = T.tab === "cards" ? viewCards() : viewEx();
-        const i = $("#gapIn,#dictIn");
+        const i = $("#gapIn,#dictIn,#fixIn");
         if (i && !i.disabled && T.tab === "ex")
           try {
             i.focus({ preventScroll: true });
@@ -2697,6 +4616,8 @@
         ["dict", tx("exDict"), tx("exDictS")],
         ["fork", tx("exFork"), tx("exForkS")],
         ["sort", tx("exSort"), tx("exSortS")],
+        ["fix", tx("exFix"), tx("exFixS")],
+        ["sit", tx("exSit"), tx("exSitS")],
       ];
       function pool() {
         const a = active();
@@ -2729,33 +4650,31 @@
           return X;
         }
         if (t === "gap" || t === "dict") {
-          const items = shuf(pool()).slice(0, 10);
+          const items = shuf(pool());
           return items.length
             ? { type: t, items, i: 0, score: 0, wrong: [], checked: false }
             : { empty: true };
         }
         if (t === "quiz") {
-          const items = shuf(pool())
-            .slice(0, 10)
-            .map((c) => {
-              const dir = Math.random() < 0.5 ? "eu" : "ue";
-              const k = dir === "eu" ? TK() : "en";
-              const correct = c[k];
-              const others = [
-                ...new Set(
-                  shuf(
-                    CARDS.filter((x) => x.en !== c.en && x[k] !== correct),
-                  ).map((x) => x[k]),
-                ),
-              ].slice(0, 3);
-              return {
-                c,
-                dir,
-                correct,
-                opts: shuf([correct, ...others]),
-                picked: null,
-              };
-            });
+          const items = shuf(pool()).map((c) => {
+            const dir = Math.random() < 0.5 ? "eu" : "ue";
+            const k = dir === "eu" ? TK() : "en";
+            const correct = c[k];
+            const others = [
+              ...new Set(
+                shuf(
+                  CARDS.filter((x) => x.en !== c.en && x[k] !== correct),
+                ).map((x) => x[k]),
+              ),
+            ].slice(0, 3);
+            return {
+              c,
+              dir,
+              correct,
+              opts: shuf([correct, ...others]),
+              picked: null,
+            };
+          });
           return items.length
             ? { type: t, items, i: 0, score: 0, wrong: [] }
             : { empty: true };
@@ -2784,6 +4703,18 @@
           const X = { type: t, sets, si: 0, score: 0, total };
           setSort(X);
           return X;
+        }
+        if (t === "fix" || t === "sit") {
+          const data = t === "fix" ? FIXES : SITS,
+            en = new Set(pool().map((c) => c.en));
+          const items = shuf(data.filter((d) => en.has(d.en))).map((d) =>
+            t === "fix"
+              ? { ...d, found: false, missed: [], checked: false }
+              : { ...d, opts: shuf([d.en, ...d.wrong]), picked: null },
+          );
+          return items.length
+            ? { type: t, items, i: 0, score: 0, wrong: [] }
+            : { empty: true, none: T.scope !== "review" };
         }
         return { empty: true };
       }
@@ -2830,6 +4761,8 @@
             dict: rDict,
             fork: rFork,
             sort: rSort,
+            fix: rFix,
+            sit: rSit,
           }[X.type](X)
         );
       }
@@ -2999,6 +4932,49 @@
     )
     .join("")}</div>
   <div class="row">${X.checked ? `<button class="btn btn-k" type="button" data-act="sNext">${X.si + 1 >= X.sets.length ? tx("finish") : tx("nextSet")}</button>` : `<button class="btn btn-k" type="button" data-act="sCheck" ${pooled.length ? "disabled" : ""}>${tx("check")}</button>`}</div></div>`;
+      }
+
+      /* 7 find the mistake */
+      function rFix(X) {
+        if (X.i >= X.items.length)
+          return resultHtml(X.score, X.items.length, X.wrong, true);
+        const f = X.items[X.i];
+        const cls = f.checked ? (f.ok ? "good" : "wrong") : "";
+        const part = (p, k) => {
+          const c =
+            f.found && k === f.bad
+              ? "found"
+              : f.missed.includes(k)
+                ? "miss"
+                : "";
+          return `<button class="fx-part ${c}" type="button" data-act="fxPart" data-k="${k}">${esc(p)}</button>`;
+        };
+        return `<div class="panel"><div class="q-meta"><span>${tx("exFix")}</span><span>${X.i + 1} / ${X.items.length}</span></div>
+  <p class="muted">${f.found ? tx("fixType") : tx("fixTap")}</p>
+  <div class="fx-sent">${f.parts.map(part).join("")}</div>
+  ${f.found ? `<div class="fx-step"><input id="fixIn" class="typed ${cls}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${f.checked ? "disabled" : ""} value="${f.checked ? esc(f.val) : ""}" aria-label="${tx("fixType")}"></div>` : ""}
+  ${f.checked ? `<p class="fb ${cls}">${f.ok ? tx("correct") : tx("correctAns", esc(f.fix[0]))}</p><div class="sit-box"><p>${esc(S.lang === "es" ? f.why_es : f.why)}</p></div>` : ""}
+  <div class="row">${f.checked ? '<button class="btn btn-k" type="button" data-act="fxNext">' + tx("next") + "</button>" : f.found ? '<button class="btn btn-k" type="button" data-act="fxCheck">' + tx("check") + "</button>" : ""}</div></div>`;
+      }
+
+      /* 8 situations */
+      function rSit(X) {
+        if (X.i >= X.items.length)
+          return resultHtml(X.score, X.items.length, X.wrong, true);
+        const q = X.items[X.i];
+        return `<div class="panel"><div class="q-meta"><span>${tx("exSit")}</span><span>${X.i + 1} / ${X.items.length}</span></div>
+  <div class="sit-box"><p>${esc(q.text)}</p></div><p class="sit-uk">${esc(q[TK()])}</p>
+  <div class="opts">${q.opts
+    .map((o, k) => {
+      let cls = "";
+      if (q.picked != null) {
+        if (o === q.en) cls = "good";
+        else if (k === q.picked) cls = "wrong";
+      }
+      return `<button class="opt ${cls}" type="button" data-act="sitPick" data-k="${k}">${esc(o)}</button>`;
+    })
+    .join("")}</div>
+  ${q.picked != null ? '<div class="row"><button class="btn btn-k" type="button" data-act="qNext">' + tx("next") + "</button></div>" : ""}</div>`;
       }
 
       /* ── actions ── */
@@ -3265,6 +5241,42 @@
             renderView();
             break;
           }
+          case "fxPart": {
+            const f = T.ex.items[T.ex.i],
+              k = +t.dataset.k;
+            if (f.found) break;
+            if (k === f.bad) f.found = true;
+            else if (!f.missed.includes(k)) f.missed.push(k);
+            renderView();
+            break;
+          }
+          case "fxCheck": {
+            const X = T.ex,
+              f = X.items[X.i],
+              i = $("#fixIn");
+            if (!i || !i.value.trim()) break;
+            f.val = i.value;
+            f.ok = f.fix.some((a) => nz(a) === nz(i.value));
+            f.checked = true;
+            if (f.ok && !f.missed.length) X.score++;
+            else X.wrong.push(f.en);
+            renderView();
+            break;
+          }
+          case "fxNext":
+            T.ex.i++;
+            renderView();
+            break;
+          case "sitPick": {
+            const X = T.ex,
+              q = X.items[X.i];
+            if (q.picked != null) break;
+            q.picked = +t.dataset.k;
+            if (q.opts[q.picked] === q.en) X.score++;
+            else X.wrong.push(q.en);
+            renderView();
+            break;
+          }
         }
       }
 
@@ -3294,6 +5306,11 @@
       document.addEventListener("keydown", (e) => {
         const tg = e.target;
         const tag = tg && tg.tagName;
+        if (e.key === "Enter" && tg.id === "fixIn") {
+          e.preventDefault();
+          act("fxCheck", tg);
+          return;
+        }
         if (e.key === "Enter" && (tg.id === "gapIn" || tg.id === "dictIn")) {
           e.preventDefault();
           const X = T.ex;
